@@ -1,0 +1,6 @@
+{
+  "name": "MotorPulse AI Dashboard",
+  "description": "A predictive maintenance dashboard for industrial motors, visualizing motor telemetry (time, current, voltage, temperature, vibration) from Google Sheets and utilizing Gemini AI for anomaly detection and diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
